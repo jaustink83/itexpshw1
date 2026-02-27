@@ -1,0 +1,2 @@
+This is file3:line1
+This is file3:line2
